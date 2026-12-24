@@ -6,6 +6,7 @@ tags: [vth-community, future, vietnam, vn30]
 license: MIT
 support_url: https://github.com/kimnt93/vn30f-carry-profile/issues
 changelog:
+  "1.0.1": "The code is in src/. It works as before."
   "1.0.0": "The first version."
 ---
 
