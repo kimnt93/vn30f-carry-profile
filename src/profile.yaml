@@ -37,4 +37,5 @@ description: |-
   Not modelled: the daily price band, daily settlement of gains and losses, the ATO and ATC
   auctions and the public holidays (add them under `holidays`).
 changelog:
+  "1.0.1": "The code is in src/. It works as before."
   "1.0.0": "The first version."
