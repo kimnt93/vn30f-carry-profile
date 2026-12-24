@@ -4,7 +4,7 @@ title: "VN30 index futures"
 summary: "A market profile of VN30 index futures: index points at 100,000 VND each, 0.1 tick, margin, a fee per contract and rolling at expiry."
 tags: [vth-community, future, vietnam, vn30]
 license: MIT
-support_url: https://github.com/kimnt93/kimnt93-vn30f-profile/issues
+support_url: https://github.com/kimnt93/vn30f-carry-profile/issues
 changelog:
   "1.0.0": "The first version."
 ---
