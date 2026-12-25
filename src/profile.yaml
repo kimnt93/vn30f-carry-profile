@@ -1,7 +1,8 @@
-# A market profile (Spec 07) in the catalog form: the MarketProfile setup object under `profile`,
-# beside its description and change log. A catalog profile is self-contained (no `extends`), and
+# A market profile (Spec 07) in the catalog form: its schema, its version (written only here) and the
+# MarketProfile setup object under `profile`. A catalog profile is self-contained (no `extends`), and
 # market_id must not be a built-in profile's id; `vth profiles validate <market_id>` checks it.
-schema: vth.profile.v1
+schema: vth.profile.v2
+version: "1.0.2"
 profile:
   market_id: kimnt93_vn30f_profile
   kind: future
@@ -23,19 +24,3 @@ profile:
   maintenance_margin_pct: 0.136
   fee_per_contract: 23000
   at_expiry: roll
-description: |-
-  VN30 index futures (VN30F1M, VN30F2M, VN30F1Q, VN30F2Q) on the HNX derivatives market.
-
-  Prices are index points, one point is 100,000 VND (`contract_multiplier`), the tick is 0.1
-  point and an order is a whole number of contracts. Short positions are allowed.
-
-  The margin and fee are example values, not a broker's schedule: an initial margin of 17% of the
-  contract value (a leverage of about 5.88), a maintenance margin of 80% of it (13.6%), and
-  23,000 VND per contract per side for the broker, the exchange and the clearing house together.
-  Set them to your broker's figures before you rely on a backtest.
-
-  Not modelled: the daily price band, daily settlement of gains and losses, the ATO and ATC
-  auctions and the public holidays (add them under `holidays`).
-changelog:
-  "1.0.1": "The code is in src/. It works as before."
-  "1.0.0": "The first version."
